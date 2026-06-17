@@ -71,6 +71,7 @@ Groq
 Llama 3.3 70B Versatile
 Visualization
 Matplotlib
+
 Project Structure
 ai_data_analyst/
 
@@ -98,7 +99,4 @@ PDF Report Export
 Advanced Visualizations
 Multi-table SQL Querying
 Resume and Job Analytics Modules
-Author
-Ben Jigi
 
-AI Engineer | Data Science | Generative AI
